@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.local
+
+# Generated vector index artifacts (rebuildable from data/college_faq.csv)
+data/faiss_index/
+
+# Local planning docs (excluded from GitHub submission)
+docs/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
